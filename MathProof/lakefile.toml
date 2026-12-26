@@ -1,0 +1,15 @@
+name = "MathProof"
+version = "0.1.0"
+defaultTargets = ["mathproof"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "SecondOrderPropositionalLogic"
+
+[[lean_exe]]
+name = "mathproof"
+root = "Main"

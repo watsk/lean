@@ -1,0 +1,16 @@
+-- This module serves as the root of the `SecondOrderPropositionalLogic` library.
+-- Import modules here that should be built as part of the library.
+import SecondOrderPropositionalLogic.Basic
+import SecondOrderPropositionalLogic.Section2.LK_section2
+import SecondOrderPropositionalLogic.Section2.LJ_section2
+import SecondOrderPropositionalLogic.Section2.Valuation_section2
+import SecondOrderPropositionalLogic.Section2.LK_soundness
+import SecondOrderPropositionalLogic.Section2.S0Tree_section2
+import SecondOrderPropositionalLogic.Section2.Lemma8
+import SecondOrderPropositionalLogic.Section2.Theorem9
+import SecondOrderPropositionalLogic.Section3.Lemma12
+import SecondOrderPropositionalLogic.Section3.S0Tree_section3
+import SecondOrderPropositionalLogic.Section3.Lemma15
+import SecondOrderPropositionalLogic.Section3.Lemma16
+import SecondOrderPropositionalLogic.Section3.Lemma17
+import SecondOrderPropositionalLogic.Section3.Theorem18
